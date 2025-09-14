@@ -43,7 +43,11 @@ const STORAGE_KEY = 'kanban-columns';
 
 export function KanbanProvider({ children }: { children: ReactNode }) {
   const [columns, setColumns] = useState<StateColumnsType>(() => {
-    const storedColumns = localStorage.getItem(STORAGE_KEY);
+    let storedColumns = null;
+
+    if (typeof window !== 'undefined') {
+      storedColumns = localStorage.getItem(STORAGE_KEY);
+    }
 
     return storedColumns
       ? JSON.parse(storedColumns)
