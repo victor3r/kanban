@@ -33,5 +33,6 @@
         "organizeImports": "on"
       }
     }
-  }
+  },
+  "javascript": { "formatter": { "arrowParentheses": "asNeeded" } }
 }

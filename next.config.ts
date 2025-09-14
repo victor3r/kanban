@@ -1,7 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  transpilePackages: ["@mantine/core", "@mantine/hooks"],
+  reactStrictMode: true,
 };
 
 export default nextConfig;
